@@ -3,6 +3,7 @@
 **Materia:** Minería de Datos II — ISTEA  
 **Año:** 2025  
 **Entorno:** Google Colab + Google Drive + PySpark + Cassandra (AstraDB)
+**En el pdf esta el planeamiento del proyecto entregado en la parte 1 de la materia**
 
 ---
 
